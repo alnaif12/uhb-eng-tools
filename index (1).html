@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>أدوات المهندس الصغير – كلية الهندسة، جامعة حفر الباطن</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
+<style>*{box-sizing:border-box}html,body{margin:0;height:100%}
+.tool{font-family:Cairo,Tahoma,Arial,sans-serif;direction:rtl;color:#3d2b22;background:#fff9f0;border-radius:22px;padding:14px;width:100%;height:100%;display:flex;flex-direction:column;gap:10px;border:3px solid #f3ddc2}
+.tool svg{width:100%;flex:1;min-height:0;border-radius:14px}
+.st{font-size:30px;font-weight:800;text-align:center;padding:6px 14px;border-radius:14px;background:#f3ddc2;color:#5e1b06;line-height:1.3}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center;font-size:22px;font-weight:700}
+.ctl button,.res button,.opts button{font:inherit;font-weight:700;font-size:22px;padding:8px 16px;border-radius:14px;border:3px solid #872a0c;background:#fff;color:#872a0c;cursor:pointer}
+.ctl button.on{background:#872a0c;color:#fbf0e1}
+.ctl input{width:180px;accent-color:#872a0c}
+[data-auto] .ctl{display:none}
+.bars{display:flex;gap:14px}.bars div{flex:1;font-size:24px;font-weight:700;display:flex;flex-direction:column;gap:2px}.bars b{font-size:30px;color:#872a0c}
+.bars i{display:block;height:16px;background:#eadfce;border-radius:8px;overflow:hidden}.bars u{display:block;height:100%;background:#c48a55;border-radius:8px;transition:width .5s}
+.stn{display:flex;gap:14px;flex:1}.sb{flex:1;background:#fff;border:3px solid #eadfce;border-radius:18px;padding:10px;text-align:center;display:flex;flex-direction:column;gap:4px;align-items:center}
+.sb.bn{border-color:#d9661a;background:#fff1e4}.sb h4{margin:0;font-size:28px;color:#872a0c}.sb p{margin:0;font-size:28px;font-weight:800}
+.sb em{font-style:normal;font-size:24px;font-weight:800;color:#fff;background:#d9661a;border-radius:10px;padding:2px 12px}.sb em.ok{background:#3b8c6e}
+.wk{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;min-height:44px}.wk s{width:40px;height:40px;border-radius:50%;background:#2f6f9f;border:5px solid #9cc4e4}
+.belt{position:relative;height:74px;background:#4b5560;border-radius:14px;overflow:hidden}.belt .trk{position:absolute;inset:34px 0 auto 0;border-top:6px dashed #fbf0e1}
+.cr{position:absolute;top:14px;width:70px;height:36px;border-radius:8px;background:#872a0c;animation:mv var(--d,5s) linear infinite;right:-90px}.cr.c2{animation-delay:calc(var(--d,5s)/-3)}.cr.c3{animation-delay:calc(var(--d,5s)/-1.5)}
+@keyframes mv{from{transform:translateX(0)}to{transform:translateX(-1500px)}}
+.out{font-size:32px;font-weight:700;text-align:center}.out b{font-size:56px;color:#872a0c}
+.q{font-size:34px}.opts{display:flex;flex-direction:column;gap:12px;flex:1;justify-content:center}.opts button{font-size:30px;padding:14px 20px;text-align:right}
+.res{text-align:center;font-size:30px;font-weight:700}
+html,body{height:auto}body{margin:0;background:#fbf5ec;font-family:Cairo,Tahoma,Arial,sans-serif;color:#3d2b22;direction:rtl}
+header{background:#872a0c;color:#fbf0e1;padding:22px 20px 16px;text-align:center}header h1{margin:0;font-size:34px;font-weight:900}header p{margin:4px 0 0;font-size:19px;opacity:.9}
+nav{position:sticky;top:0;z-index:5;background:#fbf5ec;display:flex;gap:8px;padding:10px;overflow-x:auto;border-bottom:3px solid #eadfce}
+nav a{flex:none;text-decoration:none;font-weight:800;font-size:18px;padding:8px 16px;border-radius:999px;background:#fff;border:3px solid var(--c);color:#3d2b22}
+main{max-width:980px;margin:0 auto;padding:16px}section{margin:20px 0 34px;scroll-margin-top:70px}h2{margin:0 0 10px;font-size:28px;color:#872a0c;font-weight:900}h2 small{font-size:19px;color:#7a6455;font-weight:700}
+.box{height:calc(100vh - 160px);height:calc(100svh - 160px);min-height:380px;max-height:640px}h2{margin:0 0 6px!important;font-size:24px!important}section{margin:10px 0 24px!important;scroll-margin-top:62px!important}.tool{gap:6px;padding:10px}.st{font-size:24px!important;padding:4px 10px!important}
+@media(max-width:700px){.box{height:calc(100svh - 150px);min-height:480px}.st{font-size:20px!important}.ctl button{font-size:18px}}@media(max-height:760px){header{display:none}.ctl button,.res button{font-size:18px!important;padding:5px 12px!important}}
+footer{text-align:center;padding:20px;color:#7a6455;font-size:17px}</style></head><body>
+<header><h1>أدوات المهندس الصغير</h1><p>جرّب بنفسك: كل أداة تمثل قسماً هندسياً في كلية الهندسة – جامعة حفر الباطن</p></header>
+<nav><a href="#civil" data-t="civil" style="--c:#3b8c6e">الهندسة المدنية</a><a href="#chem" data-t="chem" style="--c:#7b4fa3">الهندسة الكيميائية</a><a href="#mech" data-t="mech" style="--c:#2f6f9f">الهندسة الميكانيكية</a><a href="#elec" data-t="elec" style="--c:#e0a400">الهندسة الكهربائية</a><a href="#ind" data-t="ind" style="--c:#d9661a">الهندسة الصناعية</a><a href="#quiz" data-t="quiz" style="--c:#872a0c">أي مهندس أنت؟</a></nav><main><section id="civil"><h2>الهندسة المدنية<small> — الطريق والجسر</small></h2><div class="box"><div class="tool" data-t="civil"><div class="st">اختر الجسر ثم أضف السيارات</div>
+<svg viewBox="0 0 800 400" aria-label="اختبار الجسر"><rect width="800" height="400" fill="#dff1f8"/><rect y="320" width="800" height="80" fill="#6bb6d6"/><path d="M0 335q50-14 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/><rect x="0" y="250" width="120" height="150" fill="#a68a6d"/><rect x="680" y="250" width="120" height="150" fill="#a68a6d"/><g class="dk" style="transform-origin:120px 250px;transition:transform 1.3s ease-in"></g></svg>
+<div class="ctl"><button data-k="beam" class="on">جسر عارضة</button><button data-k="arch">جسر قوس</button><button data-k="truss">جسر مثلثات</button><button data-k="susp">جسر معلّق</button><button class="add">+ سيارة</button><button class="rs">من جديد</button></div></div>
+<script>(function(){var R=document.currentScript.previousElementSibling,AUTO=R.hasAttribute('data-auto'),Q=function(s){return R.querySelector(s)};
+var T={beam:['جسر العارضة',3],arch:['جسر القوس',6],truss:['جسر المثلثات',8],susp:['الجسر المعلّق',10]},C=['#872a0c','#2f6f9f','#e0a400','#3b8c6e','#7b4fa3','#d9661a'];
+var type='beam',n=0,fell=false,G=Q('.dk'),S=Q('.st');
+function dyf(x,D){var t=(x-400)/280;return D*(1-t*t)}
+function draw(){var cap=T[type][1],D=fell?0:(type=='beam'?44:10)*n/cap,h='',i,x,y;
+h+='<path d="M120 250Q400 '+(250+2*D)+' 680 250" fill="none" stroke="#5e1b06" stroke-width="14"/>';
+if(type=='arch')h+='<path d="M120 330Q400 170 680 330" fill="none" stroke="#872a0c" stroke-width="16"/>';
+if(type=='truss'){var p='M120 250';for(i=1;i<=8;i++)p+='L'+(120+i*70)+' '+(i%2?170:250);h+='<path d="'+p+'" fill="none" stroke="#872a0c" stroke-width="9"/><path d="M190 170H610" stroke="#872a0c" stroke-width="9"/>'}
+if(type=='susp'){h+='<path d="M250 250V100M550 250V100" stroke="#5e1b06" stroke-width="14"/><path d="M120 200L250 100Q400 230 550 100L680 200" fill="none" stroke="#c48a55" stroke-width="7"/>';
+for(x=280;x<=520;x+=30){var t=(x-250)/300,cy=(1-t)*(1-t)*100+2*(1-t)*t*230+t*t*100;h+='<path d="M'+x+' '+cy+'V250" stroke="#c48a55" stroke-width="4"/>'}}
+for(i=0;i<n;i++){x=150+i*50;y=250+dyf(x,D)-30;h+='<g transform="translate('+x+' '+y+')"><rect width="40" height="18" rx="5" fill="'+C[i%6]+'"/><rect x="9" y="-9" width="22" height="11" rx="4" fill="'+C[i%6]+'"/><circle cx="9" cy="19" r="6" fill="#222"/><circle cx="31" cy="19" r="6" fill="#222"/></g>'}
+G.innerHTML=h;G.style.transform=fell?'translateY(150px) rotate(16deg)':'';
+S.textContent=fell?'انهار الجسر! '+T[type][0]+' لا يحمل أكثر من '+cap+' سيارات':(n==0?'اختر الجسر ثم أضف السيارات':(n>=cap?T[type][0]+' تحمّل '+n+' سيارات وهو في حدّه الأقصى':T[type][0]+' يحمل '+n+' سيارة'))}
+function add(){if(fell)return;n++;if(n>T[type][1])fell=true;draw()}
+function set(k){type=k;n=0;fell=false;[].forEach.call(R.querySelectorAll('[data-k]'),function(b){b.className=b.dataset.k==k?'on':''});draw()}
+[].forEach.call(R.querySelectorAll('[data-k]'),function(b){b.onclick=function(){set(b.dataset.k)}});Q('.add').onclick=add;Q('.rs').onclick=function(){set(type)};
+draw();
+if(AUTO){var seq=['beam','arch','truss','susp'],si=0;(function run(){set(seq[si%4]);si++;var iv=setInterval(function(){add();if(fell||n>=6){clearInterval(iv);setTimeout(run,2200)}},650)})()}
+})()</script>
+</div></section><section id="chem"><h2>الهندسة الكيميائية<small> — المواد والوقود</small></h2><div class="box"><div class="tool" data-t="chem"><div class="st">رتّب طبقات المصفاة لتنقية الماء</div>
+<svg viewBox="0 0 800 400" aria-label="مصفاة الماء"><rect width="800" height="400" fill="#f1eaf7"/>
+<path d="M70 40h200l-16 130a16 16 0 0 1-16 14H102a16 16 0 0 1-16-14z" fill="#fff" stroke="#7b4fa3" stroke-width="6"/><path d="M82 90h176l-10 80H92z" class="dirty" fill="#8b5a2b"/><g class="sp"></g>
+<path d="M270 120q50 0 60 40" fill="none" stroke="#7b4fa3" stroke-width="6" stroke-dasharray="10 8"/>
+<rect x="335" y="40" width="150" height="240" rx="12" fill="#fff" stroke="#7b4fa3" stroke-width="6"/><g class="ly"></g>
+<path d="M360 300v30M460 300v30" stroke="#7b4fa3" stroke-width="6"/><path d="M330 330h160l-14 62H344z" fill="#fff" stroke="#7b4fa3" stroke-width="6"/><path class="out" d="M344 360h132l-4 28H348z" fill="#cfeaf5"/>
+<g transform="translate(560 60)" fill="#4a3a52"><rect width="210" height="270" rx="16" fill="#fff" stroke="#c9b6dc" stroke-width="3"/><rect x="20" y="40" width="170" height="26" rx="8" fill="#eee"/><rect class="bar" x="20" y="40" width="0" height="26" rx="8" fill="#3b8c6e"/><text x="190" y="30" text-anchor="end" font-size="22" font-weight="700" font-family="Cairo,Tahoma,Arial" fill="#4a3a52">نقاء الماء</text><g class="lg"></g></g></svg>
+<div class="ctl"><button data-l="gravel">+ حصى</button><button data-l="sand">+ رمل</button><button data-l="coal">+ فحم</button><button class="rs">من جديد</button></div></div>
+<script>(function(){var R=document.currentScript.previousElementSibling,AUTO=R.hasAttribute('data-auto'),Q=function(s){return R.querySelector(s)};
+var L={gravel:['حصى','#8d8b86'],sand:['رمل','#e3c58b'],coal:['فحم','#2b2b2b']},ord=[],S=Q('.st');
+function mix(a,b,t){var r=[];for(var i=0;i<3;i++)r.push(Math.round(a[i]+(b[i]-a[i])*t));return 'rgb('+r+')'}
+function calc(){var b=100,f=100,c=100,e;ord.forEach(function(k){if(k=='gravel'){b*=.05;f*=.7}if(k=='sand'){e=b>30?.4:1;f*=1-.92*e}if(k=='coal'){e=f>30?.4:1;c*=1-.9*e}});return Math.round(100-(b*.3+f*.4+c*.3))}
+function draw(){var p=calc(),h='',i,k,H=ord.length?240/ord.length:0,sp='';
+ord.forEach(function(k,i){var y=40+i*H;h+='<rect x="341" y="'+y+'" width="138" height="'+H+'" fill="'+L[k][1]+'"/><circle cx="360" cy="'+(y+H/2)+'" r="5" fill="#fff" opacity=".5"/><circle cx="420" cy="'+(y+H/2+10)+'" r="6" fill="#fff" opacity=".4"/>'});
+Q('.ly').innerHTML=h;for(i=0;i<14;i++)sp+='<circle cx="'+(100+(i*37)%150)+'" cy="'+(105+(i*23)%60)+'" r="'+(3+i%3*2)+'" fill="#4a2f12"/>';Q('.sp').innerHTML=sp;
+Q('.out').setAttribute('fill',mix([139,90,43],[207,234,245],p/100));Q('.bar').setAttribute('width',1.7*p);
+Q('.lg').innerHTML=ord.map(function(k,i){return '<rect x="164" y="'+(92+i*46)+'" width="26" height="26" rx="6" fill="'+L[k][1]+'"/><text x="152" y="'+(113+i*46)+'" text-anchor="end" font-size="22" font-weight="700" font-family="Cairo,Tahoma,Arial" fill="#4a3a52">'+(i+1)+'- '+L[k][0]+'</text>'}).join('');
+S.textContent=!ord.length?'رتّب طبقات المصفاة لتنقية الماء':ord.length<3?'نقاء الماء '+p+'% … أضف طبقة أخرى':p>=90?'ماء صافٍ '+p+'%! رتّبتها من الخشن إلى الناعم':'نقاء الماء '+p+'% فقط: جرّب من الخشن إلى الناعم'}
+function add(k){if(ord.length<3&&ord.indexOf(k)<0){ord.push(k);draw()}}
+[].forEach.call(R.querySelectorAll('[data-l]'),function(b){b.onclick=function(){add(b.dataset.l)}});Q('.rs').onclick=function(){ord=[];draw()};draw();
+if(AUTO){var A=[['coal','sand','gravel'],['gravel','sand','coal']],ai=0;(function run(){ord=[];draw();var s=A[ai++%2],i=0;var iv=setInterval(function(){if(i<3){add(s[i++])}else{clearInterval(iv);setTimeout(run,3200)}},800)})()}
+})()</script>
+</div></section><section id="mech"><h2>الهندسة الميكانيكية<small> — المحرك والعجلات</small></h2><div class="box"><div class="tool" data-t="mech"><div class="st">صمّم سيارتك وشاهد سباقها</div>
+<svg viewBox="0 0 800 300" aria-label="سباق السيارة"><rect width="800" height="300" fill="#e3eef6"/><rect y="200" width="800" height="100" fill="#4b5560"/><path d="M0 250H800" stroke="#fbf0e1" stroke-width="6" stroke-dasharray="40 30"/><rect x="740" y="150" width="14" height="100" fill="#fff"/><path d="M740 150h30v20h-30z" fill="#872a0c"/><g class="car"></g></svg>
+<div class="bars"><div><span>السرعة القصوى</span><b class="v1"></b><i><u class="b1"></u></i></div><div><span>التسارع</span><b class="v2"></b><i><u class="b2"></u></i></div><div><span>توفير الوقود</span><b class="v3"></b><i><u class="b3"></u></i></div></div>
+<div class="ctl"><button data-e="1">محرك 1</button><button data-e="2">2</button><button data-e="3">3</button><button data-e="4">4</button><button data-e="5">5</button><button data-w="0">عجلات صغيرة</button><button data-w="2">كبيرة</button><button data-b="1">شكل انسيابي</button><button data-m="1">حمولة ثقيلة</button></div></div>
+<script>(function(){var R=document.currentScript.previousElementSibling,AUTO=R.hasAttribute('data-auto'),Q=function(s){return R.querySelector(s)};
+var st={e:3,w:1,b:0,m:0},S=Q('.st'),car=Q('.car'),top=100,x=0,last=0;
+function calc(){var mass=st.m?1.6:1,drag=st.b?.8:1.4,ws=[.95,1,1.08][st.w];top=Math.round(60+22*st.e*ws/(drag*Math.sqrt(mass)));
+var ac=Math.round(st.e/mass/5*100),fu=Math.round(100-st.e*mass*drag/11.2*100);return [top,ac,fu]}
+function svg(){var r=[16,22,28][st.w],f='',i,body=st.b?'<path d="M10 -2C20 -30 60 -40 100 -40C140 -40 150 -20 180 -12L180 18H10z" fill="#872a0c"/><path d="M85 -34h40l25 20H85z" fill="#dff1f8"/>':'<rect x="10" y="-30" width="170" height="48" rx="8" fill="#872a0c"/><rect x="40" y="-62" width="95" height="36" rx="8" fill="#872a0c"/><rect x="52" y="-56" width="30" height="24" fill="#dff1f8"/><rect x="90" y="-56" width="34" height="24" fill="#dff1f8"/>';
+for(i=0;i<st.e;i++)f+='<path d="M10 '+(i*6-6)+'l-'+(14+i*3)+' 3l'+(14+i*3)+' 3z" fill="#e0a400"/>';
+if(st.m)body+='<rect x="30" y="-48" width="70" height="16" fill="#5e1b06"/>';
+return f+body+'<circle cx="55" cy="18" r="'+r+'" fill="#222"/><circle cx="55" cy="18" r="'+(r/2.4)+'" fill="#c48a55"/><circle cx="140" cy="18" r="'+r+'" fill="#222"/><circle cx="140" cy="18" r="'+(r/2.4)+'" fill="#c48a55"/>'}
+function draw(){var c=calc();car.innerHTML=svg();Q('.v1').textContent=c[0]+' كم/س';Q('.v2').textContent=c[1]+'%';Q('.v3').textContent=c[2]+'%';
+Q('.b1').style.width=Math.min(100,(c[0]-60)/1.6)+'%';Q('.b2').style.width=c[1]+'%';Q('.b3').style.width=Math.max(0,c[2])+'%';
+[].forEach.call(R.querySelectorAll('[data-e],[data-w],[data-b],[data-m]'),function(b){var k=b.dataset.e?'e':b.dataset.w?'w':b.dataset.b?'b':'m';b.className=st[k]==b.dataset[k]?'on':''});
+S.textContent='محرك '+st.e+' · '+['عجلات صغيرة','عجلات متوسطة','عجلات كبيرة'][st.w]+' · '+(st.b?'شكل انسيابي':'شكل صندوقي')+' · '+(st.m?'حمولة ثقيلة':'حمولة خفيفة')}
+[].forEach.call(R.querySelectorAll('[data-e],[data-w],[data-b],[data-m]'),function(b){b.onclick=function(){var k=b.dataset.e?'e':b.dataset.w?'w':b.dataset.b?'b':'m',v=+b.dataset[k];st[k]=(k=='e')?v:(st[k]==v?(k=='w'?1:0):v);draw()}});
+function tick(t){var dt=(t-last)/1000;last=t;x+=dt*top*1.6;if(x>800)x=-220;car.setAttribute('transform','translate('+x+' 205)');requestAnimationFrame(tick)}
+draw();requestAnimationFrame(tick);
+if(AUTO){var P=[{e:1,w:1,b:0,m:1},{e:3,w:1,b:1,m:0},{e:5,w:2,b:1,m:0},{e:5,w:0,b:0,m:1}],pi=0;(function run(){st=P[pi++%4];draw();setTimeout(run,3800)})()}
+})()</script>
+</div></section><section id="elec"><h2>الهندسة الكهربائية<small> — الطاقة والمروحة</small></h2><div class="box"><div class="tool" data-t="elec"><div class="st">حرّك الشمس واكتشف: متى تدور المروحة؟</div>
+<svg viewBox="0 0 800 380" aria-label="المروحة الشمسية"><rect width="800" height="380" fill="#e6f2fa"/><rect y="330" width="800" height="50" fill="#b9d98a"/>
+<g class="sun" transform="translate(110 80)"><g class="rays" stroke="#e0a400" stroke-width="8" stroke-linecap="round"></g><circle r="38" fill="#f2b705"/></g><g class="cl" opacity="0"><ellipse cx="120" cy="90" rx="90" ry="38" fill="#9aa7b2"/><ellipse cx="70" cy="110" rx="60" ry="30" fill="#9aa7b2"/><ellipse cx="170" cy="110" rx="60" ry="30" fill="#9aa7b2"/></g>
+<g class="pn"></g><path class="w1" d="M290 290H430" stroke="#c48a55" stroke-width="7" fill="none"/><path class="w2" d="M510 290H560V250" stroke="#c48a55" stroke-width="7" fill="none"/><g class="gap"><path d="M440 275l60 30M500 275l-60 30" stroke="#c0392b" stroke-width="8" stroke-linecap="round"/></g>
+<rect x="530" y="230" width="70" height="30" rx="6" fill="#5e1b06"/><path d="M565 230V150" stroke="#5e1b06" stroke-width="12"/><g transform="translate(565 130)"><g class="fan"><ellipse cy="-46" rx="17" ry="46" fill="#2f6f9f"/><ellipse cy="-46" rx="17" ry="46" fill="#2f6f9f" transform="rotate(120)"/><ellipse cy="-46" rx="17" ry="46" fill="#2f6f9f" transform="rotate(240)"/></g><circle r="14" fill="#872a0c"/></g></svg>
+<div class="ctl"><label>الشمس <input type="range" class="sl" min="0" max="100" value="90"></label><button data-p="1">لوح كبير</button><button data-m="1">محرك قوي</button><button class="cn">قطع السلك</button></div></div>
+<script>(function(){var R=document.currentScript.previousElementSibling,AUTO=R.hasAttribute('data-auto'),Q=function(s){return R.querySelector(s)};
+var st={s:90,p:0,m:0,c:1},S=Q('.st'),ang=0,last=0,spd=0;
+function ratio(){return st.c?(st.s/100)*(st.p?2:1)/(st.m?1.4:.7):0}
+function draw(){var h='',i,k=st.p?1.35:1;for(i=0;i<8;i++){var a=i*Math.PI/4;h+='<path d="M'+(52*Math.cos(a))+' '+(52*Math.sin(a))+'L'+(70*Math.cos(a))+' '+(70*Math.sin(a))+'"/>'}
+Q('.rays').innerHTML=h;Q('.rays').style.opacity=.2+st.s/125;Q('.cl').setAttribute('opacity',st.s<30?.95:0);
+var g='<g transform="translate(60 260) scale('+k+')"><path d="M30 0h210l-30 70H0z" fill="#2f6f9f" stroke="#1d4363" stroke-width="5"/>';for(i=1;i<5;i++)g+='<path d="M'+(30+i*42-i*6)+' 0L'+(i*42-i*6)+' 70" stroke="#9cc4e4" stroke-width="3"/>';g+='<path d="M15 35H225" stroke="#9cc4e4" stroke-width="3"/></g>';Q('.pn').innerHTML=g;
+Q('.gap').style.display=st.c?'none':'block';Q('.w1').setAttribute('d',st.c?'M290 290H500':'M290 290H430');
+var r=ratio();spd=(st.c&&r>=.4)?Math.min(r,1.5):0;
+S.textContent=!st.c?'انقطع السلك فانقطعت الدارة الكهربائية':st.s<25?'ضوء الشمس ضعيف أو غائب فلا تدور المروحة':r<.4?'اللوح الشمسي أصغر من حاجة المحرك القوي':'المروحة تدور بطاقة الشمس!';
+Q('.sl').value=st.s;[].forEach.call(R.querySelectorAll('[data-p],[data-m]'),function(b){var k=b.dataset.p?'p':'m';b.className=st[k]?'on':''});Q('.cn').textContent=st.c?'قطع السلك':'وصل السلك'}
+Q('.sl').oninput=function(){st.s=+this.value;draw()};[].forEach.call(R.querySelectorAll('[data-p],[data-m]'),function(b){b.onclick=function(){var k=b.dataset.p?'p':'m';st[k]^=1;draw()}});Q('.cn').onclick=function(){st.c^=1;draw()};
+function tick(t){var dt=(t-last)/1000;last=t;ang+=dt*spd*500;Q('.fan').setAttribute('transform','rotate('+ang%360+')');requestAnimationFrame(tick)}
+draw();requestAnimationFrame(tick);
+if(AUTO){var P=[{s:90,p:1,m:0,c:1},{s:10,p:1,m:0,c:1},{s:90,p:1,m:0,c:0},{s:60,p:0,m:1,c:1},{s:100,p:1,m:1,c:1}],pi=0;(function run(){st=P[pi++%5];draw();setTimeout(run,3400)})()}
+})()</script>
+</div></section><section id="ind"><h2>الهندسة الصناعية<small> — المصنع وخط الإنتاج</small></h2><div class="box"><div class="tool" data-t="ind"><div class="st">وزّع 9 عمال على المحطات لتصل إلى 4 سيارات في الدقيقة</div>
+<div class="stn"></div>
+<div class="belt"><div class="trk"></div><i class="cr c1"></i><i class="cr c2"></i><i class="cr c3"></i></div>
+<div class="out"></div></div>
+<script>(function(){var R=document.currentScript.previousElementSibling,AUTO=R.hasAttribute('data-auto'),Q=function(s){return R.querySelector(s)};
+var N=['تجميع الهيكل','تركيب المحرك','الطلاء والفحص'],RT=[2,1,1.5],w=[3,3,3],S=Q('.st');
+function cap(i){return w[i]*RT[i]}
+function draw(){var c=[cap(0),cap(1),cap(2)],T=Math.min.apply(null,c),bi=c.indexOf(T),pool=9-w[0]-w[1]-w[2],h='';
+for(var i=0;i<3;i++){var d='';for(var j=0;j<w[i];j++)d+='<s></s>';
+h+='<div class="sb'+(i==bi?' bn':'')+'"><h4>'+N[i]+'</h4><div class="wk">'+d+'</div><p>'+c[i]+' سيارة/د</p>'+(i==bi?'<em>عنق الزجاجة</em>':'<em class="ok">سرعة جيدة</em>')+'<div class="ctl"><button data-i="'+i+'" data-d="1">+</button><button data-i="'+i+'" data-d="-1">−</button></div></div>'}
+Q('.stn').innerHTML=h;Q('.belt').style.setProperty('--d',(14/T)+'s');
+Q('.out').innerHTML='<b>'+T+'</b> سيارة في الدقيقة'+(T>=4?' — وصلت إلى الهدف!':' — العمال المتبقون: '+pool);
+S.textContent=T>=4?'أحسنت! وزّعت العمال بذكاء':'انقل العمال إلى المحطة الأبطأ (عنق الزجاجة)';
+[].forEach.call(R.querySelectorAll('[data-i]'),function(b){b.onclick=function(){var i=+b.dataset.i,d=+b.dataset.d;if(d>0&&pool<=0)return;if(d<0&&w[i]<=1)return;w[i]+=d;draw()}})}
+draw();
+if(AUTO){(function run(){w=[3,3,3];draw();setTimeout(function(){w=[2,4,3];draw()},2600);setTimeout(run,7000)})()}
+})()</script>
+</div></section><section id="quiz"><h2>أي مهندس أنت؟<small> — اكتشف تخصصك</small></h2><div class="box"><div class="tool" data-t="quiz"><div class="st q"></div><div class="opts"></div><div class="res"></div></div>
+<script>(function(){var R=document.currentScript.previousElementSibling,Q=function(s){return R.querySelector(s)};
+var D={civ:['المهندس المدني','تبني الطرق والجسور والأبراج للمدينة'],chem:['المهندس الكيميائي','تحوّل المواد إلى وقود وأدوية وماء نقي'],mech:['المهندس الميكانيكي','تصنع المحركات والآلات والسيارات والروبوتات'],elec:['المهندس الكهربائي','تضيء المدن وتصنع الأجهزة والطاقة الشمسية'],ind:['المهندس الصناعي','تنظّم المصانع لتنتج بسرعة وجودة وأمان']};
+var Qs=[['ما هوايتك المفضلة؟',['بناء المجسّمات بالمكعبات','تجارب الألوان والخلطات','تفكيك الألعاب وإصلاح الدراجة','الأجهزة والمصابيح والإلكترونيات','ترتيب الأشياء وتنظيم الفرق']],
+['أي لعبة تفضّل؟',['بناء المدن والجسور','الاختراع وخلط العناصر','سباقات السيارات','الروبوتات والدوائر','إدارة المصانع والمطاعم']],
+['ما الذي يُدهشك أكثر؟',['برج عالٍ جداً','مادة تتحول إلى أخرى','محرك الطائرة','كيف يضيء المصباح','كيف تُصنع آلاف العلب بسرعة']],
+['في مشروع المدرسة تحب أن تكون…',['من يصمّم المجسّم','من يختار المواد ويجرّب','من يشغّل المحرك والتروس','من يوصّل الأسلاك والبطارية','من ينظّم العمل ويوزّع المهام']]],K=['civ','chem','mech','elec','ind'],q=0,sc={};
+function show(){if(q>=Qs.length){var b='civ',k;for(k in sc)if(sc[k]>(sc[b]||0))b=k;Q('.q').textContent='أنت: '+D[b][0];Q('.opts').innerHTML='';Q('.res').innerHTML='<p>'+D[b][1]+'</p><button class="rs">العب من جديد</button>';Q('.rs').onclick=function(){q=0;sc={};show()};return}
+Q('.res').innerHTML='';Q('.q').textContent=(q+1)+'/4 — '+Qs[q][0];Q('.opts').innerHTML=Qs[q][1].map(function(t,i){return '<button data-k="'+K[i]+'">'+t+'</button>'}).join('');
+[].forEach.call(R.querySelectorAll('.opts button'),function(b){b.onclick=function(){sc[b.dataset.k]=(sc[b.dataset.k]||0)+1;q++;show()}})}
+show()})()</script>
+</div></section></main><footer>نماذج تعليمية مبسّطة للتعلّم واللعب · كلية الهندسة، جامعة حفر الباطن</footer></body></html>
